@@ -1,4 +1,4 @@
-# Routes 101
+# Routes
 Like in many frameworks, to create a page, first we need to create a route for it (like a road in real life) which tells our applications router class what controller to load and which method to call.
 
 
