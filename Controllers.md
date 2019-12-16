@@ -25,11 +25,8 @@ class indexController extends Controller
 <h1><?php echo $data['title'] ?></h1>
 ```
 
-***
-
-# Important
+### Important
 * **Every controller must inherit base Controller**
 * **You can also pass data for your view to use!**
-
 
 ***
