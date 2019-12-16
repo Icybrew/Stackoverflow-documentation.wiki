@@ -48,5 +48,8 @@ class TopicController extends controller
 * Model::find(table_primary_key);
 * Model::where('row', 'value');
 
-If we model lacks functionality needed, you can always use DB class for direct connection!
+### You can always use DB::CLASS if additional functionality is needed!
 [See Database wiki](https://github.com/Diceon/Stackoverflow-documentation/wiki/Database#database)
+
+
+***
