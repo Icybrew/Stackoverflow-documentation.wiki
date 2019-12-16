@@ -1,5 +1,5 @@
 # Controllers 101
-Controllers are responsible for your logic about the page, it talks with model (if necessary) and renders page using inherited view method.\
+Controllers are responsible for your logic about the page, it talks with model (if necessary) and renders page using inherited view method.
 
 
 ### Example
@@ -25,7 +25,7 @@ class indexController extends Controller
 <h1><?php echo $data['title'] ?></h1>
 ```
 
-**Every controller must inherit base Controller**
+**Every controller must inherit base Controller**\
 **You can also pass data for your view to use!**
 
 ***
