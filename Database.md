@@ -13,7 +13,7 @@ use App\Core\DB;
 class IndexController extends Controller
 {
     public function index() {
-        $topic = DB::queryObject("SELECT * FROM Topics WHERE id = 1");
+        $topic = DB::queryObject("SELECT * FROM topics WHERE id = 1");
         echo $topic->Title;
     }
 }
