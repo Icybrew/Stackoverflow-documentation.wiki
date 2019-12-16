@@ -1,4 +1,4 @@
-# Controllers 101
+# Controllers
 Controllers are responsible for your logic about the page, it talks with model (if necessary) and renders page using inherited view method.
 
 
