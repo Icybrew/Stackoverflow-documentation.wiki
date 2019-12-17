@@ -2,6 +2,8 @@
 
 ***
 
+### Getting started
+* [Installation](https://github.com/Diceon/Stackoverflow-documentation/wiki#installation)
 * [Routes](https://github.com/Diceon/Stackoverflow-documentation/wiki/Routes)
 * [Controllers](https://github.com/Diceon/Stackoverflow-documentation/wiki/Controllers)
 * [Models](https://github.com/Diceon/Stackoverflow-documentation/wiki/Models)
