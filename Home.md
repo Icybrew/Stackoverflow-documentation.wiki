@@ -1,1 +1,28 @@
 Welcome to the Stackoverflow-documentation wiki!
+
+***
+
+* [Routes](https://github.com/Diceon/Stackoverflow-documentation/wiki/Routes)
+* [Controllers](https://github.com/Diceon/Stackoverflow-documentation/wiki/Controllers)
+* [Models](https://github.com/Diceon/Stackoverflow-documentation/wiki/Models)
+* [Database](https://github.com/Diceon/Stackoverflow-documentation/wiki/Database)
+* [Views](https://github.com/Diceon/Stackoverflow-documentation/wiki/Views)
+
+
+***
+
+# Installation
+1. Clone the repository
+``` console
+git clone https://github.com/Diceon/Stackoverflow-documentation.git
+```
+2. Install composer dependencies
+``` console
+composer install
+```
+3. Install npm dependencies (optional)
+``` console
+npm install
+```
+4. Import database structure from **_stackoverflow.sql** file.
+5. Rename **config/_database.php** to **database.php** and enter database info.
