@@ -26,3 +26,6 @@ npm install
 ```
 4. Import database structure from **_stackoverflow.sql** file.
 5. Rename **config/_database.php** to **database.php** and enter database info.
+
+
+***
