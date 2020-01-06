@@ -24,6 +24,26 @@ public function index() {
 
 ***
 
+# Route function
+To generate url to a given route, use **{{ route('route.name', params) }}** function.
+
+### Example
+```php
+/* views/***.php.twig */
+
+/* Without parameters */
+<a href="{{ route('home') }}">Home</a>
+
+
+/* With parameters */
+
+/* config/routes.php */
+Route::get('topic/{topic}', 'topicController@show')->name('topic.show');
+
+<a href="{{ route('topic.show', {'topic': 1}) }}">Topic 1</a>
+
+```
+
 
 # Twig documentation
 [Twig designer documentation](https://twig.symfony.com/doc/1.x/templates.html)
