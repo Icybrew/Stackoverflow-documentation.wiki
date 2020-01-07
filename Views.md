@@ -44,6 +44,19 @@ Route::get('topic/{topic}', 'topicController@show')->name('topic.show');
 
 ```
 
+# Method function
+Method function is helper that generates hidden input field for additional PUT, PATCH, DELETE methods since forms cannot make those requests!
+
+### Example
+```php
+/* views/***.php.twig */
+
+<form action="" method="post">
+{{ method('PUT') }}
+...
+</form>
+```
+
 
 # Twig documentation
 [Twig designer documentation](https://twig.symfony.com/doc/1.x/templates.html)
