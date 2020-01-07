@@ -15,6 +15,8 @@ Route::post('/home', 'HomeController@update'); // http://localhost/home
 ```php
 Router::get
 Router::post
+
+/* These routes require hidden _method field in forms to be passed */
 Router::patch
 Router::put
 Router::delete
