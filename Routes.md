@@ -13,8 +13,11 @@ Route::post('/home', 'HomeController@update'); // http://localhost/home
 ```
 **Don't forget about which request method you write!**
 ```php
-Route::get
-Route::post
+Router::get
+Router::post
+Router::patch
+Router::put
+Router::delete
 ```
 
 ***
